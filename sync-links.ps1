@@ -5,7 +5,8 @@ $targets = @(
     "$HOME\.codex\skills",
     "$HOME\.claude\skills",
     "$HOME\.gemini\skills",
-    "$HOME\.gemini\config\skills"
+    "$HOME\.gemini\config\skills",
+    "$HOME\.copilot\skills"
 )
 
 # SKILL.md を含むサブフォルダだけをSkillとして自動検出（.git や管理用フォルダを除外）
